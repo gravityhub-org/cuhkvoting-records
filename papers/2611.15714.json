@@ -1,0 +1,12 @@
+{
+  "abstract": "Compound lensing in double-source-plane lenses (DSPLs) introduces multiple mass-sheet transformations that bias the inferred distance ratios $\u03b2$ used to constrain cosmology. We present the recovered $\u03b2$ from lens models of simulated compound lenses and explore the systematic biases that arise from a mass-sheet transformation in the first source plane. We examined simulated observations based on SDSS J0946+1006, in which we varied the matter distribution of source 1. We found a strong correlation between the stellar-to-halo mass and the recovered $\u03b2$. We produced a simulated catalogue of DSPLs detectable by the Euclid telescope to see if the same systematic propagates to a more varied population. But at Euclid's resolution, the properties of source 1 were poorly constrained, and any correlated bias was lost in the statistical uncertainty. We inferred $w_0$ and $\u03a9_{\\rm m}$ for a flat $w$CDM cosmology from our $\u03b2$ posteriors for our combined sample. We found the cosmology biased when using the full mock Euclid sample, but reduced the bias substantially using a limited, well-modelled ''gold'' sub-sample, bringing it to within $\\sim2\u03c3$ and $\\sim1\u03c3$ of the ground-truth cosmology for simulated Euclid and Hubble Space Telescope imaging, respectively. Therefore, we must eliminate systems with unreliable lensing information, and for extreme compound lensing, the model complexity must be sufficient to reproduce the lensing observations. DSPLs remain a promising cosmological probe that could provide independent and complementary constraints to existing probes.",
+  "id": "2611.15714",
+  "title": "Can we constrain cosmology with compound gravitational lenses?",
+  "url": "https://arxiv.org/abs/2611.15714",
+  "votes": [
+    {
+      "user": "samlange04",
+      "voted_at": "2026-11-16T02:57:11.723224Z"
+    }
+  ]
+}
