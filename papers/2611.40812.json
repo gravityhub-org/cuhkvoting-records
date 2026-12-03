@@ -1,0 +1,12 @@
+{
+  "abstract": "The black hole shadow area provides a natural global measure of the overall shadow size, although analytical calculations remain challenging in rotating spacetimes. An approximate separation method for the Hamilton-Jacobi equation is introduced to analytically construct the shadows of rotating Ho\u0159ava black holes for observers at both spatial infinity and finite radial distances, and an asymptotic relationship between the projection schemes adopted at finite radial distances and spatial infinity is established. The shadow area integral is evaluated using Green's theorem, revealing an anomalous increase in the shadow area as the spin parameter $a$ increases at large observer inclination angles and high values of the Lorentz violation (LV) factor. At spatial infinity, a power series expansion in $a$ reveals that the terms involving the LV factor cancel in the second-order coefficient, while the anomalous increase in the shadow area is primarily governed by the fourth-order term. At finite radial distances, this cancellation no longer occurs, and the second-order term becomes the dominant contribution to the anomalous increase. The dependence of the second-order coefficient on the LV factor is further shown to originate exclusively from photon dynamics rather than the image plane projection.",
+  "id": "2611.40812",
+  "title": "Anomalous Increase in the Shadow Area of Rotating Ho\u0159ava Black Holes",
+  "url": "https://arxiv.org/abs/2611.40812",
+  "votes": [
+    {
+      "user": "cosmoquark",
+      "voted_at": "2026-12-03T01:57:33.995898Z"
+    }
+  ]
+}

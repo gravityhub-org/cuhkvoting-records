@@ -1,0 +1,12 @@
+{
+  "abstract": "Primordial black holes (PBHs) in the asteroid-mass range $[10^{-16}$--$10^{-11}]\\,M_\\odot$ could comprise the majority of dark matter, and this possibility remains stubbornly unexplored. In this work, we propose the use of extreme ultraviolet (EUV) microlensing as a novel probe of asteroid-mass PBH dark matter. This work implements the full microlensing formalism including wave optics, finite source effects, and energy-averaged magnification, and systematically identify optimal targets across all EUVE source classes. Using archival data from the Extreme Ultraviolet Explorer (EUVE), we derive a limit $f_{\\rm PBH} \\gtrsim 100$ over the mass range $[5 \\times 10^{-13}$--$10^{-11}]\\,M_\\odot$. While this bound on the PBH fraction of dark matter exceeds unity and is thus not constraining, it establishes that EUV microlensing is a viable observational channel. Looking ahead, we show that the proposed CASTOR space telescope could improve on present EUVE sensitivity by almost three orders of magnitude, reaching $f_{\\rm PBH} \\approx 0.35$ with a one-year exposure, which would be sufficient to test asteroid-mass PBHs as the sole dark matter component. Hence, there is a compelling case for dedicated microlensing time on future UV/EUV space telescopes to potentially discover PBH dark matter.",
+  "id": "2611.38983",
+  "title": "Extreme Ultraviolet Microlensing of Primordial Black Hole Dark Matter in the Asteroid-Mass Window",
+  "url": "https://arxiv.org/abs/2611.38983",
+  "votes": [
+    {
+      "user": "cosmoquark",
+      "voted_at": "2026-12-03T01:57:33.996005Z"
+    }
+  ]
+}

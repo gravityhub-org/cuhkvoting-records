@@ -1,0 +1,12 @@
+{
+  "abstract": "We explicitly show the equivalence between three approaches to constructing QFT expectation values on a causal set: the operator approach, the path-integral approach and the algebraic approach (using deformation quantisation). In the algebraic approach, observables are modelled as polynomial functionals of off-shell field configurations, and quantisation maps translate star products of functionals into products of field operators; in-in correlators are computed using M\u00f8ller operators, while in-out correlators and matrix elements between particle states use the time-ordering operator applied to the formal $S$-matrix. Evaluating M\u00f8ller operators on a causal set is tractable, and we give examples of how it can be done in practice. We compare diagrammatic computations of M\u00f8ller operators and expectation values of field operators, emphasizing the equivalence of the approaches. We give a double path integral expression for the vacuum expectation value of a M\u00f8ller operator and, more generally, for in-in correlators of anti-causally and causally ordered products of interacting fields. Unlike in the continuum, both sides of these identities are independently well defined.",
+  "id": "2611.38386",
+  "title": "Causal set QFT from deformation quantisation",
+  "url": "https://arxiv.org/abs/2611.38386",
+  "votes": [
+    {
+      "user": "cosmoquark",
+      "voted_at": "2026-12-03T01:57:33.995971Z"
+    }
+  ]
+}
